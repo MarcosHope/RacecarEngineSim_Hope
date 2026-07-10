@@ -1,4 +1,4 @@
-# Engine Sim — 4-Stroke Wireframe Learning Tool
+# Engine Sim | 4-Stroke Wireframe Learning Tool
 
 A real-time 3D wireframe visualization of two four-stroke engines — plus two
 complete race cars built around them — driven by physics you can poke at:
