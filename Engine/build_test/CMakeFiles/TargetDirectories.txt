@@ -1,0 +1,10 @@
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/CMakeFiles/imgui_lib.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/CMakeFiles/engine_sim.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/CMakeFiles/edit_cache.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/CMakeFiles/rebuild_cache.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/_deps/glfw-build/CMakeFiles/edit_cache.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/_deps/glfw-build/CMakeFiles/rebuild_cache.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/_deps/glfw-build/src/CMakeFiles/glfw.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/_deps/glfw-build/src/CMakeFiles/update_mappings.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/_deps/glfw-build/src/CMakeFiles/edit_cache.dir
+C:/Users/hopem/OneDrive/Documents/C++/Engine/build/_deps/glfw-build/src/CMakeFiles/rebuild_cache.dir
